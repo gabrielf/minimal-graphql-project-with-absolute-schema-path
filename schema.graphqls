@@ -1,0 +1,22 @@
+type Query {
+    hello: String
+    user(id: ID!): User
+}
+
+type Mutation {
+    setMessage(message: String!): String
+    createUser(name: String!, role: UserRole!): User
+}
+
+type User {
+    id: ID!
+    name: String!
+    email: String
+    role: UserRole!
+}
+
+enum UserRole {
+    ADMIN
+    USER
+    GUEST
+}

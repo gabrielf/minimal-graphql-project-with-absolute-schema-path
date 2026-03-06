@@ -1,0 +1,8 @@
+{
+	"dependencies": {
+		"graphql-request": "^7.4.0"
+	},
+	"devDependencies": {
+		"typescript": "^5.9.3"
+	}
+}
